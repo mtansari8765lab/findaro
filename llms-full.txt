@@ -1,0 +1,137 @@
+# Dr.Find — full page index
+
+## About Dr.Find — Dr.Find
+https://mtansari8765lab.github.io/findaro/about/
+About Dr.Find — a free search and productivity site: Wikipedia-powered search plus 17 free tools that run in your browser. Hosted on GitHub Pages.
+
+## AI Tools Directory — Dr.Find
+https://mtansari8765lab.github.io/findaro/ai-tools/
+AI Tools Directory — 25 well-known AI tools described from their published features: assistants, AI search, writing, image, video, audio, coding, productivity.
+
+## Free alternatives to popular software — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/alternatives/
+Free alternatives to popular software — free tiers and free tools for writing, design, meetings, automation and everyday tasks, from the Dr.Find directory.
+
+## AI tools for small businesses — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/business/
+AI tools for small businesses — Zapier, Canva, Copilot, Notion, Fireflies.ai and ChatGPT compared on published features, free tiers and best use.
+
+## AI tools for productivity — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/productivity/
+AI tools for productivity — Notion, Zapier, Otter.ai, Microsoft Copilot, Claude and ChatGPT compared on published features and free tiers.
+
+## AI search engines compared — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/search/
+AI search engines compared — Perplexity, ChatGPT, Google Gemini, Microsoft Copilot and Brave Search, compared on published features, free access and best use.
+
+## Best AI tools for students — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/students/
+Best AI tools for students — ChatGPT, Claude, Grammarly, QuillBot, Perplexity and Notion compared on free tiers and study use, with an academic-integrity note.
+
+## Best free AI writing tools — Dr.Find
+https://mtansari8765lab.github.io/findaro/compare/writing/
+Best free AI writing tools: ChatGPT, Claude, Grammarly, QuillBot, DeepL and Notion compared on published features. Free tiers, best uses, and how to choose.
+
+## Contact — Dr.Find
+https://mtansari8765lab.github.io/findaro/contact/
+Contact Dr.Find — email mtansari8765@gmail.com for corrections, tool problems, privacy questions, or feedback about the site.
+
+## Editorial Policy — Dr.Find
+https://mtansari8765lab.github.io/findaro/editorial-policy/
+Dr.Find Editorial Policy — how AI tool listings are chosen, why prices are never invented, why Dr.Find never claims hands-on testing, and how corrections work.
+
+## AI search engines vs Google, explained — Dr.Find
+https://mtansari8765lab.github.io/findaro/guides/ai-search-explained/
+AI search engines, explained — how answer engines like Perplexity work, how they differ from Google, when to use each, and why checking sources matters.
+
+## How to choose an AI writing tool — Dr.Find
+https://mtansari8765lab.github.io/findaro/guides/choose-writing-tool/
+How to choose an AI writing tool — a decision walkthrough: drafting assistants, editors, paraphrasers, translation and notes.
+
+## Prompt basics: better answers from AI chatbots — Dr.Find
+https://mtansari8765lab.github.io/findaro/guides/prompt-basics/
+Prompt basics — practical techniques with worked example prompts: context, constraints, examples, step-by-step requests and follow-ups, for any AI chatbot.
+
+## Dr.Find — Search smarter. Do more.
+https://mtansari8765lab.github.io/findaro/
+Dr.Find — Search smarter. Do more. Honest Wikipedia-powered search plus 17 free online tools that run in your browser. No sign-up.
+
+## Privacy Policy — Dr.Find
+https://mtansari8765lab.github.io/findaro/privacy/
+Dr.Find Privacy Policy — no accounts, everything runs in your browser. What is stored locally, what is sent to Wikipedia and third parties, and your choices.
+
+## Site Status & Roadmap — Dr.Find
+https://mtansari8765lab.github.io/findaro/site-status/
+Dr.Find Site Status & Roadmap — what is live now (search, 17 tools, AI tools directory, comparisons, guides, PWA) and what is planned for Phases 3–5.
+
+## Terms of Use — Dr.Find
+https://mtansari8765lab.github.io/findaro/terms/
+Dr.Find Terms of Use — free tools provided as-is, Wikipedia search results, local browser processing, and the rules for using the site.
+
+## Calculator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/calculator/
+Calculator — A clean everyday calculator with full expression support. Free, no sign-up, runs in your browser.
+
+## Text Case Converter — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/case-converter/
+Text Case Converter — Convert text to UPPER, lower, Title, camelCase, snake_case and more. Free, no sign-up, runs in your browser.
+
+## Color Picker & HEX / RGB Converter — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/color-picker/
+Color Picker & HEX / RGB Converter — Pick any color and get its HEX, RGB and HSL values, plus shades. Free, no sign-up, runs in your browser.
+
+## Date Calculator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/date-calculator/
+Date Calculator — Days between two dates, or add / subtract days from a date. Free, no sign-up, runs in your browser.
+
+## Image Resizer & Compressor — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/image-resizer/
+Image Resizer & Compressor — Resize and compress JPG/PNG/WebP images privately in your browser. Free, no sign-up, runs in your browser.
+
+## JSON Formatter & Validator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/json-formatter/
+JSON Formatter & Validator — Format, minify and validate JSON with precise error positions. Free, no sign-up, runs in your browser.
+
+## Lorem Ipsum Generator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/lorem-ipsum/
+Lorem Ipsum Generator — Generate placeholder text by paragraphs, sentences or words. Free, no sign-up, runs in your browser.
+
+## Password Generator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/password-generator/
+Password Generator — Create strong random passwords with secure browser cryptography. Free, no sign-up, runs in your browser.
+
+## Percentage Calculator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/percentage/
+Percentage Calculator — Work out percentages, proportions and percentage change. Free, no sign-up, runs in your browser.
+
+## Pomodoro Timer — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/pomodoro/
+Pomodoro Timer — Focus in 25-minute sprints with gentle breaks and a soft chime. Free, no sign-up, runs in your browser.
+
+## QR Code Generator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/qr-generator/
+QR Code Generator — Turn any link or text into a downloadable QR code, instantly. Free, no sign-up, runs in your browser.
+
+## Reading Time Calculator — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/reading-time/
+Reading Time Calculator — Estimate how long text takes to read aloud or silently. Free, no sign-up, runs in your browser.
+
+## Text Formatter & Cleaner — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/text-formatter/
+Text Formatter & Cleaner — Fix messy pasted text: stray line breaks, double spaces, duplicate lines. Free, no sign-up, runs in your browser.
+
+## Time Zone Converter — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/timezone-converter/
+Time Zone Converter — Convert a date and time between world time zones, DST included. Free, no sign-up, runs in your browser.
+
+## Unit Converter — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/unit-converter/
+Unit Converter — Convert length, mass, temperature, volume, speed and data units. Free, no sign-up, runs in your browser.
+
+## Video Trimmer & Compressor — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/video-trimmer/
+Video Trimmer & Compressor — Trim a clip and shrink it to an MP4 — processed in your browser, never uploaded. Free, no sign-up, runs in your browser.
+
+## Word & Character Counter — Dr.Find
+https://mtansari8765lab.github.io/findaro/tools/word-counter/
+Word & Character Counter — Count words, characters, sentences and paragraphs as you type. Free, no sign-up, runs in your browser.

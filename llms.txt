@@ -1,0 +1,25 @@
+# Dr.Find
+
+https://mtansari8765lab.github.io/findaro/
+
+Key pages:
+- [About Dr.Find — Dr.Find](https://mtansari8765lab.github.io/findaro/about/)
+- [AI Tools Directory — Dr.Find](https://mtansari8765lab.github.io/findaro/ai-tools/)
+- [Free alternatives to popular software — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/alternatives/)
+- [AI tools for small businesses — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/business/)
+- [AI tools for productivity — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/productivity/)
+- [AI search engines compared — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/search/)
+- [Best AI tools for students — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/students/)
+- [Best free AI writing tools — Dr.Find](https://mtansari8765lab.github.io/findaro/compare/writing/)
+- [Contact — Dr.Find](https://mtansari8765lab.github.io/findaro/contact/)
+- [Editorial Policy — Dr.Find](https://mtansari8765lab.github.io/findaro/editorial-policy/)
+- [AI search engines vs Google, explained — Dr.Find](https://mtansari8765lab.github.io/findaro/guides/ai-search-explained/)
+- [How to choose an AI writing tool — Dr.Find](https://mtansari8765lab.github.io/findaro/guides/choose-writing-tool/)
+- [Prompt basics: better answers from AI chatbots — Dr.Find](https://mtansari8765lab.github.io/findaro/guides/prompt-basics/)
+- [Dr.Find — Search smarter. Do more.](https://mtansari8765lab.github.io/findaro/)
+- [Privacy Policy — Dr.Find](https://mtansari8765lab.github.io/findaro/privacy/)
+- [Site Status & Roadmap — Dr.Find](https://mtansari8765lab.github.io/findaro/site-status/)
+- [Terms of Use — Dr.Find](https://mtansari8765lab.github.io/findaro/terms/)
+- [Calculator — Dr.Find](https://mtansari8765lab.github.io/findaro/tools/calculator/)
+- [Text Case Converter — Dr.Find](https://mtansari8765lab.github.io/findaro/tools/case-converter/)
+- [Color Picker & HEX / RGB Converter — Dr.Find](https://mtansari8765lab.github.io/findaro/tools/color-picker/)
