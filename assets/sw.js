@@ -16,7 +16,7 @@
  *
  * The cache name is versioned; old versions are deleted on activate.
  */
-var CACHE_NAME = "findaro-shell-v2";
+var CACHE_NAME = "findaro-shell-v3";
 var SCOPE = self.registration.scope;
 var INDEX_URL = new URL("../index.html", SCOPE).href;
 var ROOT_URL = new URL("../", SCOPE).href;
@@ -26,6 +26,7 @@ var ROOT_URL = new URL("../", SCOPE).href;
 var CORE_ASSETS = [
   ROOT_URL,
   INDEX_URL,
+  new URL("app.js", SCOPE).href,
   new URL("manifest.webmanifest", SCOPE).href,
   new URL("icon-192.png", SCOPE).href,
   new URL("icon-512.png", SCOPE).href,
