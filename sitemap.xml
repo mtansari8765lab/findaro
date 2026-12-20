@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mtansari8765lab.github.io/findaro/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/findaro/about/</loc>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/findaro/ai-tools/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/findaro/guides/ai-search-explained/</loc>
@@ -135,5 +135,9 @@
   <url>
     <loc>https://mtansari8765lab.github.io/findaro/compare/alternatives/</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://mtansari8765lab.github.io/findaro/compare/coding/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
